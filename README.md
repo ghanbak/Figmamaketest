@@ -1,7 +1,7 @@
 
-  # Untitled
+  # Gradient Gallery Page
 
-  This is a code bundle for Untitled. The original project is available at https://www.figma.com/design/Kmg2G7YlE7JMOHmucjARq6/Untitled.
+  This is a code bundle for Gradient Gallery Page. The original project is available at https://www.figma.com/design/Kmg2G7YlE7JMOHmucjARq6/Gradient-Gallery-Page.
 
   ## Running the code
 
